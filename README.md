@@ -51,7 +51,7 @@ Instale as dependências:
 npm install
 ```
 
-Execute o projeto:
+Execute o projeto: (Alterar)
 
 ```bash
 npm run dev
