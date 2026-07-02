@@ -67,7 +67,7 @@ npm install
 Crie um arquivo `.env` na raiz do projeto utilizando o arquivo `.env.example` como base:
 
 ```env
-VITE_API_URL=https://rest.coincap.io/v3/assets
+VITE_API_URL="https://rest.coincap.io/v3/assets"
 VITE_API_KEY=SUA_CHAVE_DA_API
 ```
 
