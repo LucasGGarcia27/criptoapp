@@ -71,7 +71,9 @@ VITE_API_URL="https://rest.coincap.io/v3/assets"
 VITE_API_KEY=SUA_CHAVE_DA_API
 ```
 
-A chave da API pode ser obtida criando uma conta gratuita na plataforma da CoinCap.
+A chave da API pode ser ser obtida criando uma conta gratuita na CoinCap:
+
+https://pro.coincap.io/dashboard
 
 ### 5. Execute a aplicação
 
