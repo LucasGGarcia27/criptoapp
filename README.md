@@ -1,86 +1,118 @@
-# CriptoApp
+# 🚀 CriptoApp
 
-Aplicação web desenvolvida com React e TypeScript para consulta de criptomoedas em tempo real.
+Aplicação web desenvolvida com **React**, **TypeScript** e **Vite** para consulta de criptomoedas em tempo real, utilizando a API da CoinCap.
 
-## 🚀 Demonstração
+## 📷 Demonstração
 
-Acesse o projeto:
+Acesse o projeto online:
 
-https://portfolio-kohl-seven-81.vercel.app
+👉 https://portfolio-kohl-seven-81.vercel.app
+
+---
 
 ## 📖 Sobre o Projeto
 
-O CriptoApp permite pesquisar criptomoedas e acompanhar informações atualizadas do mercado de forma simples e intuitiva.
+O **CriptoApp** permite consultar informações atualizadas sobre criptomoedas de forma simples, rápida e intuitiva.
 
-Este projeto foi desenvolvido com foco no aprendizado de React, TypeScript e consumo de APIs externas.
+A aplicação consome dados em tempo real da API da **CoinCap**, exibindo informações relevantes do mercado por meio de uma interface responsiva e de fácil utilização.
+
+Este projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais de desenvolvimento Front-end, como consumo de APIs, componentização, gerenciamento de estado e utilização do TypeScript.
+
+---
 
 ## ✨ Funcionalidades
 
-- Consulta de criptomoedas
-- Exibição de dados atualizados
-- Interface responsiva
-- Busca rápida de ativos
-- Integração com API externa
+* 🔍 Pesquisa de criptomoedas
+* 📈 Consulta de dados atualizados em tempo real
+* 📱 Interface responsiva
+* ⚡ Busca rápida de ativos
+* 🌐 Integração com a API da CoinCap
 
-## 🛠 Tecnologias Utilizadas
+---
 
-- React
-- TypeScript
-- Vite
-- CSS
-- Git e GitHub
-- Vercel
+## 🛠️ Tecnologias Utilizadas
 
-## 📦 Instalação
+* React
+* TypeScript
+* Vite
+* CSS
+* Git
+* GitHub
+* Vercel
 
-Clone o repositório:
+---
+
+## 📦 Como executar o projeto
+
+### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/LucasGGarcia27/portfolio.git
 ```
 
-Acesse a pasta do projeto:
+### 2. Acesse a pasta do projeto
 
 ```bash
 cd portfolio
 ```
 
-Instale as dependências:
+### 3. Instale as dependências
 
 ```bash
 npm install
 ```
 
-Execute o projeto: (Alterar)
+### 4. Configure as variáveis de ambiente
+
+Crie um arquivo `.env` na raiz do projeto utilizando o arquivo `.env.example` como base:
+
+```env
+VITE_API_URL=https://rest.coincap.io/v3/assets
+VITE_API_KEY=SUA_CHAVE_DA_API
+```
+
+A chave da API pode ser obtida criando uma conta gratuita na plataforma da CoinCap.
+
+### 5. Execute a aplicação
 
 ```bash
 npm run dev
 ```
 
-## 🔑 Variáveis de Ambiente
+Após iniciar o servidor, acesse:
 
-Crie um arquivo `.env` baseado no arquivo:
-
-```bash
-.env.example
+```
+http://localhost:5173
 ```
 
-e configure as chaves necessárias.
+---
+
+## 🔑 API Utilizada
+
+Os dados das criptomoedas são fornecidos pela **CoinCap API**.
+
+Para utilizar a aplicação localmente, é necessário possuir uma chave de acesso (`API Key`).
+
+---
 
 ## 🎯 Aprendizados
 
-Durante o desenvolvimento deste projeto, pratiquei:
+Durante o desenvolvimento deste projeto, foram praticados conceitos como:
 
-- Componentização com React
-- Tipagem utilizando TypeScript
-- Consumo de APIs REST
-- Gerenciamento de estado
-- Deploy utilizando Vercel
-- Controle de versão com Git e GitHub
+* Componentização com React
+* Tipagem estática utilizando TypeScript
+* Consumo de APIs REST
+* Gerenciamento de estado
+* Manipulação de requisições assíncronas
+* Organização de componentes
+* Deploy utilizando Vercel
+* Controle de versão com Git e GitHub
+
+---
 
 ## 👨‍💻 Autor
 
-Lucas Garcia
+**Lucas Garcia**
 
 GitHub:
 https://github.com/LucasGGarcia27
