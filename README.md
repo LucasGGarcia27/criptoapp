@@ -120,4 +120,4 @@ GitHub:
 https://github.com/LucasGGarcia27
 
 LinkedIn:
-https://www.linkedin.com/in/lucas-garcia-052aab1b2/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bi%2ByVXedAQouCjyOR6rCjWg%3D%3D
+linkedin.com/in/lucasgarcia27
